@@ -1,0 +1,5 @@
+- Experience ranges used the upper number; the feed now uses the minimum years accepted.
+- City aliases were case-sensitive; normalization and duplicate keys now ignore case.
+- Added city and job-title search, with fresher filtering enabled by default and newest results first.
+- Added GET /jobs and verified it against the starter dataset; the original tests were not edited.
+- Skipped a frontend and database: a read-only API over the provided JSON was enough.
